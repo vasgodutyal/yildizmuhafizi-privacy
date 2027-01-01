@@ -13,7 +13,9 @@ açıksa kayıtlar o yedekte de bulunabilir.
 Oyunda yalnız senin isteyerek açtığın ödüllü reklamlar vardır. Reklamları Google AdMob sunar.
 Reklam yüklemek için Google; cihaz ve reklam kimliği, IP adresi (yaklaşık konum), cihaz bilgisi ve
 reklam etkileşimi gibi verileri toplayabilir. Reklamlar, oyun açıldığında önceden yüklenir.
-Pilot adın ve oyun ilerlemen Google'a gönderilmez. iPhone'da uygulamalar arası izleme izni istenmez.
+Pilot adın ve oyun ilerlemen Google'a gönderilmez.
+iPhone'da Google'ın reklam kimliğini kullanabilmesi için önce izleme iznin sorulur. İzin vermezsen reklam kimliğin paylaşılmaz,
+oyun aynı şekilde çalışır. Kararını iPhone Ayarları → Gizlilik ve Güvenlik → Takip bölümünden değiştirebilirsin.
 Yasanın gerektirdiği ülkelerde önce onayın alınır; seçimini Ayarlar → Reklam gizlilik seçenekleri'nden değiştirebilirsin.
 Google'ın veriyi nasıl kullandığı: <https://policies.google.com/technologies/partner-sites>
 
@@ -40,7 +42,9 @@ is on, records may also exist in that backup.
 The game only has rewarded ads that you choose to open. Ads are provided by Google AdMob.
 To load ads, Google may collect data such as device and advertising identifiers, IP address (approximate location),
 device information and ad interactions. Ads are loaded in advance when the game opens.
-Your pilot name and game progress are not sent to Google. On iPhone, the game does not ask for permission to track you across apps.
+Your pilot name and game progress are not sent to Google.
+On iPhone, you are asked for tracking permission before Google can use your advertising identifier. If you decline, the identifier is not shared
+and the game works the same way. You can change your choice in iPhone Settings → Privacy & Security → Tracking.
 Where the law requires it, your consent is requested first; you can change your choice in Settings → Ad privacy options.
 How Google uses data: <https://policies.google.com/technologies/partner-sites>
 
